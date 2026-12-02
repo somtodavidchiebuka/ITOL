@@ -362,3 +362,58 @@ figcaption {
 .custom-table th {
     color:#e6e6e6;
 }
+
+/* About Us Styles */
+
+.two-column-container {
+    color: #e6e6e6;
+    display: flex;
+    justify-content: space-between;
+    margin: 100px 50px 70px;
+}
+
+.column {
+    flex-basis: 48%;
+}
+
+.column img {
+    width: 100%;
+    height: auto;
+}
+
+.about-section {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin: 80px auto;
+    max-width: 800px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+    font-size: 24px;
+    color: #e6e6e6;
+    display: inline-block;
+    border-bottom: 2px solid #e6e6e6;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.about-section p {
+    font-size: 20px;
+    color: #e6e6e6;
+    line-height: 1.6;
+    margin: 0px;
+}
+
+/* Call to action section */
+
+.call-to-action {
+    color: #e6e6e6;
+    background-color: rgba(75, 186, 255, 0.05);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.call-to-action h2 {
+    color: #e6e6e6;
+}
