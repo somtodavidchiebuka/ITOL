@@ -43,6 +43,7 @@ nav a:hover {
 body {
     background-color: #32323c;
     font-family: "Montserrat", sans-serif;
+    color: #e6e6e6;
 }
 
 /* Discovery Section Styles */
@@ -418,4 +419,66 @@ figcaption {
 
 .call-to-action h2 {
     color: #e6e6e6;
+}
+
+
+/* Button Alignment for Tours Page */
+/* .tour-content {
+    display: flex;
+    justify-content: space-between;
+} */
+
+.tour-button {
+    align-self: flex-end;
+}
+
+/* Tour Section Styles */
+
+.tour-chapter-section-1 {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin: 80px auto;
+    max-width: 800px;
+    margin-bottom: 10vh;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.tour-chapter-section-2, .tour-chapter-section-3 {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 800px;
+    margin-bottom: 10vh;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.tour-content h2 {
+    font-size: 18px;
+    color: #e6e6e6;
+    display: inline-block;
+    border-bottom: 2px solid #e6e6e6;
+    margin-bottom: 5px;
+}
+
+.tour-button-container {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.tour-button {
+    text-transform: uppercase;
+    font-size: 16px;
+    color: #fff;
+    background-color: #1b1b20;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0,3s;
+}
+
+.tour-button:hover {
+    background-color: #2b6289;
 }
