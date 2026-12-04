@@ -369,26 +369,28 @@ figcaption {
 .two-column-container {
     color: #e6e6e6;
     display: flex;
+    align-items: stretch;
     justify-content: space-between;
     margin: 100px 50px 70px;
 }
 
 .column {
-    flex-basis: 48%;
+    flex: 1;
+    min-width: 0;
 }
 
 .column img {
     width: 100%;
-    margin: 80px auto;
+    height: 100%;
     object-fit: cover;
-    max-width: 800px;
+    display: block;
 }
 
 .about-section {
     background-color: rgba(255, 255, 255, 0.05);
     padding: 20px;
-    margin: 80px auto;
-    max-width: 800px;
+    height: 100%;
+    box-sizing: border-box;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -397,7 +399,6 @@ figcaption {
     color: #e6e6e6;
     display: inline-block;
     border-bottom: 2px solid #e6e6e6;
-    display: inline-block;
     margin-bottom: 5px;
 }
 
@@ -405,7 +406,27 @@ figcaption {
     font-size: 20px;
     color: #e6e6e6;
     line-height: 1.6;
-    margin: 0px;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .two-column-container {
+        flex-direction: column;
+        margin: 80px 20px 40px;
+        gap: 20px;
+    }
+
+    .column img {
+        height: 300px;
+    }
+
+    .about-section {
+        height: auto;
+    }
+
+    .about-section p {
+        font-size: 16px;
+    }
 }
 
 /* Call to action section */
